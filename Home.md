@@ -8,5 +8,5 @@ Discover the API-Cinemas workspace on Postman! Dive into structured API collecti
 ## Explore the API Swagger
 Discover the API-Cinemas Sawgger.
 
-[API-Cinemas Swwager ](http://localhost:8080/swagger-ui/index.html#/)
+[API-Cinemas Swagger ](http://localhost:8080/swagger-ui/index.html#/)
 
